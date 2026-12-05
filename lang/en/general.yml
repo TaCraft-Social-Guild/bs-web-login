@@ -1,2 +1,12 @@
 title: Launcher Web Login
-description: Web login for launchers, returning Yggdrasil credentials to the local callback
+description: Web login for launchers, returning Yggdrasil credentials to the local callback, plus multiple launcher download buttons for third-party accounts
+
+config-title: Launcher Web Login Settings
+launcher-list: Launcher download buttons
+launcher-list-hint: "One launcher per line in the format Name|Download URL, e.g. HMCL|https://example.com/hmcl.exe. URL-only lines get a name from the domain. Lines starting with # are ignored."
+launcher-default-name: "Launcher :index"
+
+launcher-notice-title: Get the Dedicated Launcher
+launcher-notice-body: You are signed in with a third-party account. Our dedicated launcher gives you more reliable skin syncing and sign-in.
+launcher-notice-button: Download Now
+launcher-notice-unconfigured: The launcher download URL has not been set on this site yet. Please contact the administrator.

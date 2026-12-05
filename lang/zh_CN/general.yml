@@ -1,2 +1,12 @@
 title: 启动器网页登录
-description: 为启动器提供网页快捷登录，登录成功后自动把 Yggdrasil 凭据送回本机
+description: 为启动器提供网页快捷登录，登录成功后自动把 Yggdrasil 凭据送回本机；并给第三方账号首页加多个启动器下载按钮
+
+config-title: 启动器网页登录设置
+launcher-list: 启动器下载按钮
+launcher-list-hint: "每行一个启动器，格式为「名称|下载地址」。例如：HMCL|https://example.com/hmcl.exe。只填地址时会按域名自动命名；以 # 开头的行会被忽略。"
+launcher-default-name: "启动器 :index"
+
+launcher-notice-title: 下载专属启动器
+launcher-notice-body: 你正在使用第三方账号登录，推荐使用本站专属启动器，可获得更稳定的皮肤同步与登录体验。
+launcher-notice-button: 立即下载
+launcher-notice-unconfigured: 本站尚未设置启动器下载地址，请联系管理员。

@@ -3,6 +3,8 @@
 {% block title %}登录失败{% endblock %}
 
 {% block content %}
-  <p class="login-box-msg">{{ message }}</p>
+  <p class="login-box-msg" style="color:#dc3545;font-weight:600;">
+    {{ message ?: '启动器登录失败（TcsLauncherLogin），请从启动器重新发起登录。' }}
+  </p>
   <a href="{{ url('/') }}" class="btn btn-default btn-block">返回首页</a>
 {% endblock %}
