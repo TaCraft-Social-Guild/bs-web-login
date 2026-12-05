@@ -1,0 +1,19 @@
+{
+    "name": "tcs/tcs-launcher-login",
+    "description": "为启动器提供网页快捷登录回调，登录后把 Yggdrasil 凭据送回本机",
+    "type": "blessing-skin-plugin",
+    "authors": [
+        {
+            "name": "tcs"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "TcsLauncherLogin\\": "src/"
+        }
+    }
+}

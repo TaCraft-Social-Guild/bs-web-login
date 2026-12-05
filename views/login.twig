@@ -1,0 +1,21 @@
+{% extends 'auth.base' %}
+
+{% block title %}选择角色{% endblock %}
+
+{% block content %}
+  <p class="login-box-msg">选择要用于启动器登录的角色</p>
+
+  <form method="post">
+    {{ csrf_field() }}
+    <input type="hidden" name="state" value="{{ state }}">
+    {% for player in players %}
+      <button type="submit" name="player" value="{{ player.name }}" class="btn btn-primary btn-block">
+        {{ player.name }}
+      </button>
+    {% endfor %}
+  </form>
+
+  <p class="text-center text-muted" style="margin-top: 15px; font-size: 13px;">
+    请选择你要登录的角色 ID，选好后启动器会自动完成登录。
+  </p>
+{% endblock %}

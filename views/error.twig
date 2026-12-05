@@ -1,0 +1,8 @@
+{% extends 'auth.base' %}
+
+{% block title %}登录失败{% endblock %}
+
+{% block content %}
+  <p class="login-box-msg">{{ message }}</p>
+  <a href="{{ url('/') }}" class="btn btn-default btn-block">返回首页</a>
+{% endblock %}
